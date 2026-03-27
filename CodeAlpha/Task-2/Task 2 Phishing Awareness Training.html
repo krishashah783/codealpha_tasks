@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phishing Awareness Training Module</title>
+<style>
+body{font-family:Arial, sans-serif;margin:0;background:#e6eef6;background-color:#e6eef6}
+header{background-image:url('https://www.malwarebytes.com/wp-content/uploads/sites/2/2024/05/phishing.webp?w=1024');background-size:cover;background-position:center;color:white;padding:40px;text-align:center}
+section{padding:25px;margin:20px;background:white;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.1)}
+h2{color:#0b5ed7}
+button{padding:10px 15px;border:none;background:#0b5ed7;color:white;border-radius:6px;cursor:pointer}
+.quiz-option{display:block;margin:8px 0;padding:10px;border:1px solid #ddd;border-radius:6px;cursor:pointer}
+.quiz-option:hover{background:#eef3ff}
+#result{font-weight:bold;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Phishing Awareness Training</h1>
+<p>Learn how to identify and avoid phishing attacks</p>
+</header>
+
+<section>
+<h2>1. What is Phishing?</h2>
+<p>Phishing is a cyber attack where attackers pretend to be trusted organizations to steal sensitive information like passwords, credit card numbers, or personal data.</p>
+<p>Attackers usually use emails, fake websites, SMS messages, or phone calls to trick victims.</p>
+</section>
+
+<section>
+<h2>2. Types of Phishing Attacks</h2>
+<ul>
+<li>Email Phishing</li>
+<li>Spear Phishing (targeted attacks)</li>
+<li>Smishing (SMS phishing)</li>
+<li>Vishing (voice phishing)</li>
+<li>Clone Phishing</li>
+</ul>
+</section>
+
+<section>
+<h2>3. How to Recognize Phishing Emails</h2>
+<ul>
+<li>Unknown sender address</li>
+<li>Urgent messages like "Act Immediately"</li>
+<li>Spelling or grammar mistakes</li>
+<li>Suspicious attachments or links</li>
+<li>Requests for passwords or personal information</li>
+</ul>
+</section>
+
+<section>
+<h2>4. Fake Website Warning Signs</h2>
+<ul>
+<li>Incorrect or misspelled website URL</li>
+<li>No HTTPS security lock</li>
+<li>Poor website design</li>
+<li>Requests for sensitive information</li>
+</ul>
+</section>
+
+<section>
+<h2>5. Social Engineering Tactics</h2>
+<p>Attackers manipulate human emotions to trick victims.</p>
+<ul>
+<li>Urgency: "Your account will be locked"</li>
+<li>Fear: "Security alert detected"</li>
+<li>Authority: Pretending to be IT support</li>
+<li>Curiosity: "See who viewed your profile"</li>
+</ul>
+</section>
+
+<section>
+<h2>6. Best Practices to Stay Safe</h2>
+<ul>
+<li>Verify email senders</li>
+<li>Avoid clicking unknown links</li>
+<li>Enable Two-Factor Authentication</li>
+<li>Use strong passwords</li>
+<li>Keep software updated</li>
+</ul>
+</section>
+
+<section>
+<h2>7. Real World Example</h2>
+<p><b>Email:</b> support@amaz0n-security.com</p>
+<p><b>Message:</b> "Your account has suspicious activity. Click the link below to verify immediately."</p>
+<p>This email leads to a fake login page designed to steal your credentials.</p>
+</section>
+
+<section>
+<h2>8. Quick Quiz</h2>
+
+<p><b>Question 1: Which of the following is a sign of phishing?</b></p>
+<div class="quiz-option" onclick="checkAnswer1(false)">A. Email from known contact</div>
+<div class="quiz-option" onclick="checkAnswer1(true)">B. Email asking for password urgently</div>
+<div class="quiz-option" onclick="checkAnswer1(false)">C. Secure website with HTTPS</div>
+<div class="quiz-option" onclick="checkAnswer1(false)">D. Official company newsletter</div>
+<p id="result1"></p>
+
+<p><b>Question 2: Which is a good signal of a phishing site?</b></p>
+<div class="quiz-option" onclick="checkAnswer2(false)">A. HTTPS padlocks</div>
+<div class="quiz-option" onclick="checkAnswer2(true)">B. Mismatched domain and company</div>
+<div class="quiz-option" onclick="checkAnswer2(false)">C. Professional Logo</div>
+<p id="result2"></p>
+
+</section>
+
+<section>
+<h2>Conclusion</h2></h2>
+<p>Phishing attacks are common but preventable. By recognizing suspicious emails, verifying websites, and following cybersecurity best practices, you can protect your personal and organizational data.</p>
+</section>
+
+<script>
+function checkAnswer1(correct){
+let result=document.getElementById('result1');
+if(correct){
+result.innerHTML="✅ Correct! This is a common phishing sign.";
+result.style.color="green";
+}else{
+result.innerHTML="❌ Incorrect. Look for urgent requests for sensitive information.";
+result.style.color="red";
+}
+}
+
+function checkAnswer2(correct){
+let result=document.getElementById('result2');
+if(correct){
+result.innerHTML="✅ Correct! Mismatched domains are a strong phishing indicator.";
+result.style.color="green";
+}else{
+result.innerHTML="❌ Incorrect. Check the domain carefully when identifying phishing sites.";
+result.style.color="red";
+}
+}
+</script>
+
+</body>
+</html>
